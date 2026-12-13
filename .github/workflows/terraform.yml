@@ -32,7 +32,7 @@ jobs:
       - name: Authenticate with Vault
         uses: hashicorp/vault-action@v3
         with:
-          url: https://20.115.58.14:8200
+          url: http://20.115.58.14:8200
           method: jwt
           role: gh-actions-role
           secrets: |
