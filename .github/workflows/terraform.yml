@@ -34,7 +34,7 @@ jobs:
         with:
           url: http://20.115.58.14:8200
           method: jwt
-          role: gh-actions-role
+          role: github-role
           secrets: |
             azure/creds/terraform-role client_id | ARM_CLIENT_ID ;
             azure/creds/terraform-role client_secret | ARM_CLIENT_SECRET
